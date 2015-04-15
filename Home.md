@@ -8,6 +8,6 @@ Git 사용법
 
 * [How to Using Git in eclipse](http://www.nextree.co.kr/github-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0/)
 
-SBT 
+SBT(Scala Build Tool)
 
 * scala 프로젝트를 관리하는 SBT 에 대해서 스터디가 필요
